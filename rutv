@@ -1,1 +1,13 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia" tvg-name="Россия РТР (Asia)" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Россия РТР",Россия РТР (Asia 720p)
+http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_ASIA.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@CIS" tvg-name="Россия РТР (CIS)" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Россия РТР",Россия РТР (CIS 720p)
+http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_SNG.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia" tvg-name="Россия РТР (Asia Mirror)" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Россия РТР",Россия РТР (Asia Mirror 720p)
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_PLANETARTRHD720_ASIA.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@CIS" tvg-name="Россия РТР (CIS Mirror)" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Россия РТР",Россия РТР (CIS Mirror 720p)
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_PLANETARTRHD720_SNG.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@Europe" tvg-name="Planeta RTR (Europe)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/RTR_Planeta_Europe.png" group-title="Россия РТР",Planeta RTR (Europe 720p)
+http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_EURO.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru@USA" tvg-name="Planeta RTR (USA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/RTR_Planeta_Europe.png" group-title="Россия РТР",Planeta RTR (USA 720p)
+http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_USA.m3u8
